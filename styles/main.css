@@ -1,0 +1,145 @@
+~*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+.container{
+    max-width: 1555px;
+    /* padding: 0 20px; */
+    margin: 0 auto;
+    
+}
+.header_container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.first{
+    background-image:url(/images/Rectangle\(1\).png) ;
+    background-repeat: no-repeat;
+    background-position-x:right ;
+}
+.links{
+    display: flex;
+    gap: 40px;
+}
+.link{
+        font-family: "Inter", sans-serif;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0px;
+color: #222124;
+text-decoration: none;
+}
+
+.max{
+    font-family: "Inter", sans-serif;
+font-weight: 700;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0px;
+color: white;
+}
+.korzin{
+    position: relative;
+}
+.group3{
+    position: absolute;
+    right: -10px;
+    top: -10px;
+
+
+}
+.call_img{
+    position: relative;
+    padding-top: 10px;
+
+}
+.img{
+    position: absolute;
+}
+.imgg{
+    margin-top: -10px;
+    margin-left: -20px;
+}
+.tell{
+display: flex;
+gap: 20px;
+align-items: center;
+}
+.call_right{
+    display: flex;
+    gap: 30px;
+}
+.call_left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.calling{
+    font-family: "Inter", sans-serif;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+color: white;
+}
+.logotip{
+    display: flex;
+    align-items: center;
+}
+@media  screen and (max-width:800px) {
+    .links{
+        display: none;
+    }
+    .calls{
+        display: none;
+    }
+   .first{
+        background-image: none;
+    }
+
+}
+@media screen and (min-width:800px) {
+    .menyu{
+        display: none;
+        gap: 341px;
+
+    }
+
+}
+.wrapper{
+    display: flex;
+    margin-top: 123px;
+}
+.title{
+    font-family: "Inter", sans-serif;
+    width: 434px;
+font-weight: 900px;
+font-size: 80px;
+line-height: 85px;
+letter-spacing: 0px;
+margin-bottom: 20px;
+
+}
+.subtitle{
+    font-family: "Inter", sans-serif;
+font-weight: 400;
+font-size: 18px;
+line-height: 32px;
+letter-spacing: 0px;
+width: 397px;
+margin-bottom: 20px;
+}
+.wrapper_right{
+    margin-top: -100px;
+    align-items: center;
+    margin-left: -70px;
+}
+.img_group{
+    display: flex;
+    gap: 41px;
+align-items: center;
+}
